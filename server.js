@@ -21,7 +21,7 @@ app.get("/", (req, res) => {
     access_type: "offline",
     scope: ["https://www.googleapis.com/auth/analytics.readonly"],
   });
-  res.send(`<a href="${authUrl}">Authenticate with Google</a>`);
+  res.send(`<a href="${}">Authenticate with Google</a>`);
 });
 
 // Step 2: Google redirects back with code
