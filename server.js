@@ -17,8 +17,6 @@ const oAuth2Client = new google.auth.OAuth2(
 
 // Step 1: Ask user to authenticate
 app.get("/", (req, res) => {
-    
-    
   const authUrl = oAuth2Client.generateAuthUrl({
     access_type: "offline",
     scope: ["https://www.googleapis.com/auth/analytics.readonly"],
